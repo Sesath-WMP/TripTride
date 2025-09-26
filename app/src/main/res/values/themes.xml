@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.TripTide3" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Customize colors if you want -->
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="splashFragment"/>
+    <item type="id" name="onboard1Fragment"/>
+    <item type="id" name="onboard2Fragment"/>
+    <item type="id" name="onboard3Fragment"/>
+    <item type="id" name="signInFragment"/>
+    <item type="id" name="signUpFragment"/>
+    <item type="id" name="homeFragment"/>
+    <item type="id" name="profileFragment"/>
+    <item type="id" name="editProfileFragment"/>
+</resources>

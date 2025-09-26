@@ -1,0 +1,11 @@
+<resources>
+    <color name="tide_green">#24D14C</color>
+    <color name="tide_green_dark">#1EB542</color>
+    <color name="neon_accent">#A5FF3F</color>
+    <color name="bg">#FFFFFF</color>
+    <color name="text_primary">#111315</color>
+    <color name="text_secondary">#7E8A9A</color>
+    <color name="card_bg">#F6F7F9</color>
+    <color name="chip_bg">#EEF1F4</color>
+    <color name="divider">#11000000</color>
+</resources>
